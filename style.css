@@ -7,7 +7,9 @@
 
 /* Your images should be linked as if the CSS file sits in the same folder as the images. ie. no paths. */
 
-
+:root{
+	--border-color: #555753;
+}
 /* basic elements */
 html {
 	margin: 0;
@@ -16,11 +18,14 @@ html {
 body { 
 	font: 75% georgia, sans-serif;
 	line-height: 1.88889;
-	color: #555753; 
-	background: #fff url(http://csszengarden.com/001/blossoms.jpg) no-repeat bottom right; 
+	color: var(--border-color); 
+	background: url(http://csszengarden.com/001/blossoms.jpg) repeat;; 
 	margin: 0; 
-	padding: 0;
 	}
+
+div {
+
+}
 p { 
 	margin-top: 0; 
 	text-align: justify;
@@ -93,6 +98,7 @@ header {
 }
 
 .summary {
+	border: var(--border-color) solid 10px;
 	clear: both; 
 	margin: 20px 20px 20px 10px; 
 	width: 160px; 
